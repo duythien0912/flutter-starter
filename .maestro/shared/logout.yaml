@@ -1,0 +1,21 @@
+# Subflow: sign out from the Profile tab through the confirm dialog.
+#
+# PREREQUISITE — a signed-in session on any shell tab.
+appId: ${APP_ID}
+---
+- tapOn:
+    id: nav-profile
+- extendedWaitUntil:
+    visible:
+      id: profile-logout
+    timeout: 15000
+- tapOn:
+    id: profile-logout
+- extendedWaitUntil:
+    visible: "(?s).*(Đăng xuất\\?|Sign out\\?).*"
+    timeout: 10000
+- tapOn: "(?s)(Đăng xuất|Sign out)"
+- extendedWaitUntil:
+    visible:
+      id: login-phone-input
+    timeout: 30000

@@ -1,0 +1,4 @@
+tags:
+  previews:
+    # Rendering every preview takes longer than a unit test.
+    timeout: 5x

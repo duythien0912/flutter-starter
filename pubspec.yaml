@@ -1,0 +1,112 @@
+name: app_starter
+description: "Flutter starter template with flavors, clean architecture and a shared UI kit"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.10
+  shimmer: 3.0.0
+
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+
+  get_it: ^7.7.0
+
+  path_provider: ^2.1.4
+  path: ^1.9.0
+
+  flutter_secure_storage: ^9.2.2
+
+  flutter_inappwebview: 6.1.5
+
+  dio: ^5.7.0
+  connectivity_plus: ^6.1.0
+  dio_cache_interceptor: ^3.5.0
+  dio_cache_interceptor_hive_store: ^3.2.2
+
+  go_router: ^14.6.2
+  app_links: 7.0.0
+
+  extended_image: ^10.0.1
+  flutter_cache_manager: ^3.4.1
+
+  http_certificate_pinning: ^3.0.1
+
+  intl: ^0.20.2
+  logger: ^2.4.0
+  rxdart: ^0.28.0
+  json_annotation: ^4.9.0
+  dartz: ^0.10.1
+  shared_preferences: ^2.3.3
+  crypto: ^3.0.6
+  uuid: ^4.5.1
+  flutter_screenutil: 5.9.3
+  flutter_native_splash: 2.4.4
+  package_info_plus: ^8.1.2
+  url_launcher: 6.3.2
+  app_badge_plus: 1.2.7
+  visibility_detector: 0.4.0+2
+
+  sentry_flutter: ^9.30.1
+
+  firebase_core: ^4.15.1
+  firebase_analytics: ^12.6.1
+  firebase_remote_config: ^6.7.1
+  firebase_messaging: ^16.7.1
+  firebase_app_check: ^0.4.9
+  flutter_local_notifications: 19.5.0
+
+  app_settings: ^5.1.2
+
+  permission_handler: ^11.3.1
+  app_tracking_transparency: ^2.0.6+1
+  fluttertoast: ^8.2.12
+
+  markdown: 7.3.1
+  sms_autofill: ^2.4.1
+  pin_code_fields: ^9.4.0
+
+  shorebird_code_push: ^2.0.5
+  restart_app: ^1.3.2
+  inspire_blur: ^0.4.1
+  ume2_core: ^2.0.3
+  ume2_kit_device: ^2.0.3
+  ume2_kit_dio: ^2.0.2
+  sensors_plus: ^7.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  very_good_analysis: ^6.0.0
+
+  build_runner: ^2.4.12
+  json_serializable: ^6.8.0
+
+  mockito: ^5.4.4
+  bloc_test: ^9.1.7
+  faker: ^2.2.0
+
+  change_app_package_name: ^1.5.0
+
+flutter:
+  uses-material-design: true
+  config:
+    enable-swift-package-manager: false
+  generate: true
+
+  assets:
+    - assets/images/states/
+    - assets/icons/
+    - shorebird.yaml

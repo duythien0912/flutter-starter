@@ -1,0 +1,24 @@
+# The Home bell opens the inbox and the list renders.
+#
+# PREREQUISITE — USE_MOCK_API=true (25 mock notifications, 3 unread) or an
+#   account with at least one notification; run via scripts/e2e.sh.
+appId: ${APP_ID}
+name: Notifications — open the inbox from Home
+properties:
+  order: 30
+---
+- runFlow: ../shared/ensure_logged_in.yaml
+- tapOn:
+    id: notifications-button
+- extendedWaitUntil:
+    visible:
+      id: notification-item
+    timeout: 20000
+- takeScreenshot: notifications-01-list
+# `back` is Android-only; on iOS it does nothing.
+- tapOn:
+    id: app-bar-back
+- extendedWaitUntil:
+    visible:
+      id: home-page
+    timeout: 15000

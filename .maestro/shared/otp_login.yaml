@@ -1,0 +1,31 @@
+# Subflow: sign in with TEST_PHONE and TEST_OTP from the login page.
+#
+# PREREQUISITE — the login page is on screen.
+appId: ${APP_ID}
+---
+- tapOn:
+    id: login-phone-input
+- inputText: ${TEST_PHONE}
+- hideKeyboard:
+    optional: true
+- tapOn:
+    id: login-continue-button
+- extendedWaitUntil:
+    visible:
+      id: otp-input
+    timeout: 30000
+- tapOn:
+    id: otp-input
+- inputText: ${TEST_OTP}
+- extendedWaitUntil:
+    visible: "(?s).*(Trang chủ|Home|Allow|Cho phép).*"
+    timeout: 30000
+- runFlow:
+    when:
+      visible: "(?s)(Allow|Cho phép)"
+    commands:
+      - tapOn: "(?s)(Allow|Cho phép)"
+- extendedWaitUntil:
+    visible:
+      id: home-page
+    timeout: 30000

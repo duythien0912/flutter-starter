@@ -1,0 +1,30 @@
+# Happy path: a fresh install signs in with a phone and the OTP.
+#
+# PREREQUISITE — USE_MOCK_API=true in the flavor's .env (any phone works, OTP
+#   123456), or TEST_PHONE and TEST_OTP of a real account; run via scripts/e2e.sh.
+appId: ${APP_ID}
+name: Auth — phone OTP login
+properties:
+  order: 10
+---
+- launchApp:
+    clearState: true
+    permissions:
+      all: allow
+# iOS keeps the session in the keychain, which clearState does not wipe.
+- extendedWaitUntil:
+    visible: "(?s).*(Trang chủ|Home|Nhập số điện thoại|Enter phone number).*"
+    timeout: 40000
+- runFlow:
+    when:
+      visible:
+        id: nav-profile
+    commands:
+      - runFlow: ../shared/logout.yaml
+- extendedWaitUntil:
+    visible:
+      id: login-phone-input
+    timeout: 40000
+- takeScreenshot: auth-login-01-form
+- runFlow: ../shared/otp_login.yaml
+- takeScreenshot: auth-login-02-home

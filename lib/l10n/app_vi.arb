@@ -1,0 +1,459 @@
+{
+  "@@locale": "vi",
+  "appTitle": "App Starter",
+  "@appTitle": {
+    "description": "Tiêu đề ứng dụng"
+  },
+  "navHome": "Trang chủ",
+  "@navHome": {
+    "description": "Nhãn tab trang chủ"
+  },
+  "navProfile": "Cá nhân",
+  "@navProfile": {
+    "description": "Nhãn tab cá nhân"
+  },
+  "commonClose": "Đóng",
+  "@commonClose": {
+    "description": "Nhãn nút đóng"
+  },
+  "commonBack": "Quay lại",
+  "@commonBack": {
+    "description": "Nhãn nút quay lại"
+  },
+  "retry": "Thử lại",
+  "@retry": {
+    "description": "Nút thử lại"
+  },
+  "emptySectionTitle": "Chưa có dữ liệu",
+  "@emptySectionTitle": {
+    "description": "Tiêu đề trạng thái trống"
+  },
+  "emptySectionContent": "Nội dung sẽ được hiển thị tại đây.",
+  "@emptySectionContent": {
+    "description": "Nội dung trạng thái trống"
+  },
+  "errorSectionTitle": "Chưa tải được",
+  "@errorSectionTitle": {
+    "description": "Tiêu đề trạng thái lỗi"
+  },
+  "errorSectionContent": "Bấm Thử lại hoặc kéo màn hình xuống.",
+  "@errorSectionContent": {
+    "description": "Nội dung trạng thái lỗi"
+  },
+  "connectivityBackOnline": "Đã kết nối lại",
+  "@connectivityBackOnline": {
+    "description": "Banner khi có mạng trở lại"
+  },
+  "connectivityOffline": "Không có kết nối mạng.",
+  "@connectivityOffline": {
+    "description": "Banner khi mất mạng"
+  },
+  "errorConnectionTimeout": "Hết thời gian kết nối - Vui lòng kiểm tra internet",
+  "@errorConnectionTimeout": {
+    "description": "Lỗi hết thời gian kết nối"
+  },
+  "errorSessionExpired": "Phiên đăng nhập đã hết hạn - Vui lòng đăng nhập lại",
+  "@errorSessionExpired": {
+    "description": "Lỗi phiên đăng nhập hết hạn"
+  },
+  "errorResourceNotFound": "Không tìm thấy tài nguyên",
+  "@errorResourceNotFound": {
+    "description": "Lỗi 404"
+  },
+  "errorServerError": "Lỗi máy chủ - Vui lòng thử lại sau",
+  "@errorServerError": {
+    "description": "Lỗi 5xx"
+  },
+  "errorGeneric": "Đã xảy ra lỗi. Vui lòng thử lại.",
+  "@errorGeneric": {
+    "description": "Lỗi chung"
+  },
+  "errorRequestCancelled": "Yêu cầu đã bị hủy",
+  "@errorRequestCancelled": {
+    "description": "Yêu cầu bị hủy"
+  },
+  "errorNoInternet": "Không có kết nối internet",
+  "@errorNoInternet": {
+    "description": "Không có internet"
+  },
+  "errorNetworkGeneric": "Đã xảy ra lỗi mạng",
+  "@errorNetworkGeneric": {
+    "description": "Lỗi mạng chung"
+  },
+  "errorPageTitle": "Không tìm thấy trang",
+  "@errorPageTitle": {
+    "description": "Tiêu đề trang lỗi điều hướng"
+  },
+  "errorPageMessage": "Rất tiếc, chúng tôi không tìm thấy trang bạn cần. Trang có thể đã được di chuyển hoặc xóa.",
+  "@errorPageMessage": {
+    "description": "Nội dung trang lỗi điều hướng"
+  },
+  "errorPageBadge": "LỖI 404",
+  "@errorPageBadge": {
+    "description": "Nhãn mã lỗi trang lỗi điều hướng"
+  },
+  "errorPageDetails": "Chi tiết lỗi:",
+  "@errorPageDetails": {
+    "description": "Tiêu đề chi tiết lỗi"
+  },
+  "errorPageGoHome": "Về trang chủ",
+  "@errorPageGoHome": {
+    "description": "Nút về trang chủ"
+  },
+  "errorPageGoBack": "Quay lại",
+  "@errorPageGoBack": {
+    "description": "Nút quay lại"
+  },
+  "webviewLoadFailedTitle": "Không tải được trang",
+  "@webviewLoadFailedTitle": {
+    "description": "Tiêu đề lỗi webview"
+  },
+  "webviewLoadFailedMessage": "Đã xảy ra lỗi khi tải trang.",
+  "@webviewLoadFailedMessage": {
+    "description": "Nội dung lỗi webview"
+  },
+  "webviewDownloadStarted": "Đã bắt đầu tải xuống",
+  "@webviewDownloadStarted": {
+    "description": "Thông báo bắt đầu tải xuống"
+  },
+  "homeTitle": "Trang chủ",
+  "@homeTitle": {
+    "description": "Tiêu đề trang chủ"
+  },
+  "demoSectionButtons": "Nút bấm",
+  "@demoSectionButtons": {
+    "description": "Tiêu đề nhóm demo nút"
+  },
+  "demoButtonPrimary": "Nút chính",
+  "@demoButtonPrimary": {
+    "description": "Nút demo chính"
+  },
+  "demoButtonOutline": "Nút viền",
+  "@demoButtonOutline": {
+    "description": "Nút demo viền"
+  },
+  "demoSectionOverlays": "Hộp thoại và bảng",
+  "@demoSectionOverlays": {
+    "description": "Tiêu đề nhóm demo overlay"
+  },
+  "demoShowDialog": "Mở hộp thoại",
+  "@demoShowDialog": {
+    "description": "Nút mở hộp thoại demo"
+  },
+  "demoShowSheet": "Mở bảng dưới",
+  "@demoShowSheet": {
+    "description": "Nút mở bottom sheet demo"
+  },
+  "demoShowToast": "Hiện thông báo nhanh",
+  "@demoShowToast": {
+    "description": "Nút hiện toast demo"
+  },
+  "demoDialogTitle": "Xác nhận",
+  "@demoDialogTitle": {
+    "description": "Tiêu đề hộp thoại demo"
+  },
+  "demoDialogBody": "Bạn có muốn tiếp tục không?",
+  "@demoDialogBody": {
+    "description": "Nội dung hộp thoại demo"
+  },
+  "demoDialogConfirm": "Đồng ý",
+  "@demoDialogConfirm": {
+    "description": "Nút đồng ý hộp thoại demo"
+  },
+  "demoDialogCancel": "Hủy",
+  "@demoDialogCancel": {
+    "description": "Nút hủy hộp thoại demo"
+  },
+  "demoSheetTitle": "Bảng dưới",
+  "@demoSheetTitle": {
+    "description": "Tiêu đề bottom sheet demo"
+  },
+  "demoSheetBody": "Nội dung bảng dưới nằm ở đây.",
+  "@demoSheetBody": {
+    "description": "Nội dung bottom sheet demo"
+  },
+  "demoToastMessage": "Đây là thông báo nhanh",
+  "@demoToastMessage": {
+    "description": "Nội dung toast demo"
+  },
+  "demoSectionStates": "Trạng thái",
+  "@demoSectionStates": {
+    "description": "Tiêu đề nhóm demo trạng thái"
+  },
+  "demoSectionShimmer": "Khung chờ",
+  "@demoSectionShimmer": {
+    "description": "Tiêu đề nhóm demo shimmer"
+  },
+  "profileTitle": "Cá nhân",
+  "@profileTitle": {
+    "description": "Tiêu đề trang cá nhân"
+  },
+  "profileLanguage": "Ngôn ngữ",
+  "@profileLanguage": {
+    "description": "Nhãn chọn ngôn ngữ"
+  },
+  "profileLanguageVietnamese": "Tiếng Việt",
+  "@profileLanguageVietnamese": {
+    "description": "Tên tiếng Việt"
+  },
+  "profileLanguageEnglish": "English",
+  "@profileLanguageEnglish": {
+    "description": "Tên tiếng Anh"
+  },
+  "profileVersion": "Phiên bản {version}",
+  "@profileVersion": {
+    "description": "Phiên bản ứng dụng",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "profileOpenWebview": "Mở trang web",
+  "@profileOpenWebview": {
+    "description": "Nút mở webview demo"
+  },
+  "forceUpdateTitle": "Cần cập nhật ứng dụng",
+  "@forceUpdateTitle": {
+    "description": "Tiêu đề lớp phủ bắt buộc cập nhật"
+  },
+  "forceUpdateMessage": "Phiên bản hiện tại không còn được hỗ trợ. Vui lòng cập nhật ứng dụng để tiếp tục sử dụng.",
+  "@forceUpdateMessage": {
+    "description": "Nội dung lớp phủ bắt buộc cập nhật"
+  },
+  "forceUpdateButton": "Cập nhật ngay",
+  "@forceUpdateButton": {
+    "description": "Nút mở cửa hàng ứng dụng để cập nhật"
+  },
+  "codePushCriticalTitle": "Cập nhật quan trọng",
+  "@codePushCriticalTitle": {
+    "description": "Tiêu đề lớp phủ bản vá bắt buộc"
+  },
+  "codePushCriticalMessage": "Một bản cập nhật quan trọng đã sẵn sàng. Vui lòng khởi động lại ứng dụng để tiếp tục.",
+  "@codePushCriticalMessage": {
+    "description": "Nội dung lớp phủ bản vá bắt buộc"
+  },
+  "codePushRecommendedTitle": "Có bản cập nhật mới",
+  "@codePushRecommendedTitle": {
+    "description": "Tiêu đề hộp thoại bản vá khuyến nghị"
+  },
+  "codePushRecommendedMessage": "Một bản cập nhật mới đã sẵn sàng. Khởi động lại ứng dụng để áp dụng ngay.",
+  "@codePushRecommendedMessage": {
+    "description": "Nội dung hộp thoại bản vá khuyến nghị"
+  },
+  "codePushRestartButton": "Khởi động lại",
+  "@codePushRestartButton": {
+    "description": "Nút khởi động lại để áp dụng bản vá"
+  },
+  "codePushLaterButton": "Để sau",
+  "@codePushLaterButton": {
+    "description": "Nút bỏ qua hộp thoại bản vá trong phiên này"
+  },
+  "codePushManualRestartMessage": "Vui lòng đóng ứng dụng và mở lại để hoàn tất cập nhật.",
+  "@codePushManualRestartMessage": {
+    "description": "Hiển thị thay cho nút khởi động lại khi ứng dụng không tự khởi động lại được"
+  },
+  "cancel": "Hủy",
+  "@cancel": {
+    "description": "Nút hủy"
+  },
+  "confirm": "Xác nhận",
+  "@confirm": {
+    "description": "Nút xác nhận"
+  },
+  "commonDataUpdated": "Dữ liệu đã được cập nhật mới",
+  "@commonDataUpdated": {
+    "description": "Thông báo sau khi kéo để làm mới thành công"
+  },
+  "errorFailedToLogin": "Đăng nhập thất bại. Vui lòng thử lại.",
+  "@errorFailedToLogin": {
+    "description": "Lỗi đăng nhập thất bại"
+  },
+  "errorFailedToRefreshToken": "Làm mới phiên đăng nhập thất bại. Vui lòng thử lại.",
+  "@errorFailedToRefreshToken": {
+    "description": "Lỗi làm mới token thất bại"
+  },
+  "loginTitle": "Đăng nhập",
+  "@loginTitle": {
+    "description": "Tiêu đề trang đăng nhập"
+  },
+  "loginSubtitle": "Nhập số điện thoại đang sử dụng để tiếp tục",
+  "@loginSubtitle": {
+    "description": "Phụ đề trang đăng nhập"
+  },
+  "loginPhoneLabel": "Số điện thoại",
+  "@loginPhoneLabel": {
+    "description": "Nhãn ô nhập số điện thoại"
+  },
+  "loginPhoneHint": "Nhập số điện thoại",
+  "@loginPhoneHint": {
+    "description": "Placeholder ô nhập số điện thoại"
+  },
+  "loginContinue": "Tiếp tục",
+  "@loginContinue": {
+    "description": "Nút tiếp tục đăng nhập"
+  },
+  "phoneInvalid": "Số điện thoại chưa đúng",
+  "@phoneInvalid": {
+    "description": "Lỗi số điện thoại chưa đúng"
+  },
+  "otpTitle": "Nhập mã xác thực",
+  "@otpTitle": {
+    "description": "Tiêu đề trang OTP"
+  },
+  "otpSubtitle": "Mã xác thực 6 số được gửi đến số điện thoại",
+  "@otpSubtitle": {
+    "description": "Phụ đề trang OTP"
+  },
+  "otpError": "Mã xác thực không chính xác. Vui lòng thử lại.",
+  "@otpError": {
+    "description": "Lỗi OTP sai"
+  },
+  "otpRateLimitExceeded": "Bạn đã yêu cầu xác thực quá nhiều lần. Vui lòng thử lại sau.",
+  "@otpRateLimitExceeded": {
+    "description": "Lỗi yêu cầu OTP quá nhiều lần"
+  },
+  "otpResend": "Gửi lại",
+  "@otpResend": {
+    "description": "Nút gửi lại OTP"
+  },
+  "otpResendTimer": "Gửi lại mã xác thực sau: ",
+  "@otpResendTimer": {
+    "description": "Nhãn đếm ngược gửi lại OTP"
+  },
+  "otpResending": "Đang gửi lại mã xác thực...",
+  "@otpResending": {
+    "description": "Chữ khi đang gửi lại OTP"
+  },
+  "otpResendSuccess": "Đã gửi lại mã xác thực thành công!",
+  "@otpResendSuccess": {
+    "description": "Toast gửi lại OTP thành công"
+  },
+  "otpVerifyingTitle": "Đang xác thực",
+  "@otpVerifyingTitle": {
+    "description": "Tiêu đề hộp thoại đang xác thực OTP"
+  },
+  "otpVerifyingBackConfirm": "Hệ thống đang xác thực mã. Bạn có chắc muốn quay lại?",
+  "@otpVerifyingBackConfirm": {
+    "description": "Xác nhận khi quay lại lúc đang xác thực OTP"
+  },
+  "logoutDialogTitle": "Đăng xuất?",
+  "@logoutDialogTitle": {
+    "description": "Tiêu đề hộp thoại đăng xuất"
+  },
+  "logoutDialogMessage": "Bạn có chắc muốn đăng xuất khỏi tài khoản này?",
+  "@logoutDialogMessage": {
+    "description": "Nội dung hộp thoại đăng xuất"
+  },
+  "profileLogout": "Đăng xuất",
+  "@profileLogout": {
+    "description": "Mục đăng xuất trong trang cá nhân"
+  },
+  "profileSettings": "Cài đặt",
+  "@profileSettings": {
+    "description": "Mục cài đặt trong trang cá nhân"
+  },
+  "settingsTitle": "Cài đặt",
+  "@settingsTitle": {
+    "description": "Tiêu đề trang cài đặt"
+  },
+  "settingsNotifications": "Thông báo",
+  "@settingsNotifications": {
+    "description": "Nhóm thông báo trong cài đặt"
+  },
+  "settingsNotificationsToggle": "Nhận thông báo đẩy",
+  "@settingsNotificationsToggle": {
+    "description": "Công tắc thông báo đẩy"
+  },
+  "settingsNotificationsError": "Không thể cập nhật cài đặt thông báo.",
+  "@settingsNotificationsError": {
+    "description": "Lỗi khi đổi cài đặt thông báo"
+  },
+  "settingsDeleteAccount": "Xóa tài khoản",
+  "@settingsDeleteAccount": {
+    "description": "Mục xóa tài khoản"
+  },
+  "settingsDeleteAccountMessage": "Tài khoản và dữ liệu của bạn sẽ bị xóa. Hãy cho chúng tôi biết lý do ra đi.",
+  "@settingsDeleteAccountMessage": {
+    "description": "Mô tả xóa tài khoản"
+  },
+  "settingsDeleteAccountHint": "Lý do xóa tài khoản",
+  "@settingsDeleteAccountHint": {
+    "description": "Placeholder lý do xóa tài khoản"
+  },
+  "settingsDeleteAccountConfirm": "Xóa tài khoản",
+  "@settingsDeleteAccountConfirm": {
+    "description": "Nút xác nhận xóa tài khoản"
+  },
+  "notificationsTitle": "Thông báo",
+  "@notificationsTitle": {
+    "description": "Tiêu đề màn thông báo"
+  },
+  "notificationsMarkAllRead": "Đã xem",
+  "@notificationsMarkAllRead": {
+    "description": "Nút đánh dấu đã đọc tất cả"
+  },
+  "notificationsMarkAllReadSuccess": "Đánh dấu đã đọc tất cả thành công.",
+  "@notificationsMarkAllReadSuccess": {
+    "description": "Toast đánh dấu đã đọc thành công"
+  },
+  "notificationsMarkAllReadFailed": "Không thể đánh dấu đã đọc tất cả.",
+  "@notificationsMarkAllReadFailed": {
+    "description": "Toast đánh dấu đã đọc thất bại"
+  },
+  "notificationsEmptyTitle": "Bạn chưa có thông báo nào",
+  "@notificationsEmptyTitle": {
+    "description": "Tiêu đề trạng thái rỗng của thông báo"
+  },
+  "notificationsEmptyMessage": "Thông tin mới sẽ xuất hiện tại đây.",
+  "@notificationsEmptyMessage": {
+    "description": "Mô tả trạng thái rỗng của thông báo"
+  },
+  "notificationsRemindTitle": "Đừng bỏ lỡ điều gì",
+  "@notificationsRemindTitle": {
+    "description": "Tiêu đề thẻ nhắc bật thông báo"
+  },
+  "notificationsRemindMessage": "Bật thông báo để nhận cập nhật mới nhất.",
+  "@notificationsRemindMessage": {
+    "description": "Nội dung thẻ nhắc bật thông báo"
+  },
+  "notificationsRemindEnable": "Bật",
+  "@notificationsRemindEnable": {
+    "description": "Nút bật thông báo trên thẻ nhắc"
+  },
+  "timeJustNow": "Vừa xong",
+  "@timeJustNow": {
+    "description": "Thời gian: vừa xong"
+  },
+  "timeMinutesAgo": "{count} phút trước",
+  "@timeMinutesAgo": {
+    "description": "Thời gian: số phút trước",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "timeHoursAgo": "{count} giờ trước",
+  "@timeHoursAgo": {
+    "description": "Thời gian: số giờ trước",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "timeYesterday": "Hôm qua",
+  "@timeYesterday": {
+    "description": "Thời gian: hôm qua"
+  },
+  "timeDaysAgo": "{count} ngày trước",
+  "@timeDaysAgo": {
+    "description": "Thời gian: số ngày trước",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

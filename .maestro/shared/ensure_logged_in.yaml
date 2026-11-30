@@ -1,0 +1,25 @@
+# Subflow: guarantee an authenticated session without wiping app state.
+#
+# Resumes the app and only performs an OTP login when the app is actually
+# logged out (the router redirects every unauthenticated route to /login).
+#
+# PREREQUISITE
+#   - USE_MOCK_API=true in the flavor's .env (any phone works, OTP 123456),
+#     or a real account in TEST_PHONE/TEST_OTP; run via scripts/e2e.sh
+appId: ${APP_ID}
+---
+- launchApp:
+    clearState: false
+    stopApp: true
+    permissions:
+      all: allow
+
+- extendedWaitUntil:
+    visible: "(?s).*(Trang chủ|Home|Nhập số điện thoại|Enter phone number).*"
+    timeout: 40000
+
+- runFlow:
+    when:
+      visible: "(?s).*(Nhập số điện thoại|Enter phone number).*"
+    commands:
+      - runFlow: otp_login.yaml

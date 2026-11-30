@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Copy Config (dev)",
+      "type": "shell",
+      "command": "./scripts/copy_configs.sh dev",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "silent",
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Copy Config (uat)",
+      "type": "shell",
+      "command": "./scripts/copy_configs.sh uat",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "silent",
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Copy Config (prod)",
+      "type": "shell",
+      "command": "./scripts/copy_configs.sh prod",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "silent",
+        "panel": "shared",
+        "clear": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "@@locale": "en",
+  "appTitle": "App Starter",
+  "@appTitle": {
+    "description": "Tiêu đề ứng dụng"
+  },
+  "navHome": "Home",
+  "@navHome": {
+    "description": "Nhãn tab trang chủ"
+  },
+  "navProfile": "Profile",
+  "@navProfile": {
+    "description": "Nhãn tab cá nhân"
+  },
+  "commonClose": "Close",
+  "@commonClose": {
+    "description": "Nhãn nút đóng"
+  },
+  "commonBack": "Back",
+  "@commonBack": {
+    "description": "Nhãn nút quay lại"
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Nút thử lại"
+  },
+  "emptySectionTitle": "Nothing here yet",
+  "@emptySectionTitle": {
+    "description": "Tiêu đề trạng thái trống"
+  },
+  "emptySectionContent": "Content will show up here.",
+  "@emptySectionContent": {
+    "description": "Nội dung trạng thái trống"
+  },
+  "errorSectionTitle": "Couldn't load",
+  "@errorSectionTitle": {
+    "description": "Tiêu đề trạng thái lỗi"
+  },
+  "errorSectionContent": "Tap Retry or pull down to refresh.",
+  "@errorSectionContent": {
+    "description": "Nội dung trạng thái lỗi"
+  },
+  "connectivityBackOnline": "Back online",
+  "@connectivityBackOnline": {
+    "description": "Banner khi có mạng trở lại"
+  },
+  "connectivityOffline": "No network connection.",
+  "@connectivityOffline": {
+    "description": "Banner khi mất mạng"
+  },
+  "errorConnectionTimeout": "Connection timeout - Please check your internet",
+  "@errorConnectionTimeout": {
+    "description": "Lỗi hết thời gian kết nối"
+  },
+  "errorSessionExpired": "Session expired - Please login again",
+  "@errorSessionExpired": {
+    "description": "Lỗi phiên đăng nhập hết hạn"
+  },
+  "errorResourceNotFound": "Resource not found",
+  "@errorResourceNotFound": {
+    "description": "Lỗi 404"
+  },
+  "errorServerError": "Server error - Please try again later",
+  "@errorServerError": {
+    "description": "Lỗi 5xx"
+  },
+  "errorGeneric": "An error occurred",
+  "@errorGeneric": {
+    "description": "Lỗi chung"
+  },
+  "errorRequestCancelled": "Request cancelled",
+  "@errorRequestCancelled": {
+    "description": "Yêu cầu bị hủy"
+  },
+  "errorNoInternet": "No internet connection",
+  "@errorNoInternet": {
+    "description": "Không có internet"
+  },
+  "errorNetworkGeneric": "Network error occurred",
+  "@errorNetworkGeneric": {
+    "description": "Lỗi mạng chung"
+  },
+  "errorPageTitle": "Page not found",
+  "@errorPageTitle": {
+    "description": "Tiêu đề trang lỗi điều hướng"
+  },
+  "errorPageMessage": "Sorry, we couldn't find the page you're looking for. It might have been moved or deleted.",
+  "@errorPageMessage": {
+    "description": "Nội dung trang lỗi điều hướng"
+  },
+  "errorPageBadge": "404 ERROR",
+  "@errorPageBadge": {
+    "description": "Nhãn mã lỗi trang lỗi điều hướng"
+  },
+  "errorPageDetails": "Error details:",
+  "@errorPageDetails": {
+    "description": "Tiêu đề chi tiết lỗi"
+  },
+  "errorPageGoHome": "Go to home",
+  "@errorPageGoHome": {
+    "description": "Nút về trang chủ"
+  },
+  "errorPageGoBack": "Go back",
+  "@errorPageGoBack": {
+    "description": "Nút quay lại"
+  },
+  "webviewLoadFailedTitle": "Failed to load page",
+  "@webviewLoadFailedTitle": {
+    "description": "Tiêu đề lỗi webview"
+  },
+  "webviewLoadFailedMessage": "An error occurred while loading the page.",
+  "@webviewLoadFailedMessage": {
+    "description": "Nội dung lỗi webview"
+  },
+  "webviewDownloadStarted": "Download started",
+  "@webviewDownloadStarted": {
+    "description": "Thông báo bắt đầu tải xuống"
+  },
+  "homeTitle": "Home",
+  "@homeTitle": {
+    "description": "Tiêu đề trang chủ"
+  },
+  "demoSectionButtons": "Buttons",
+  "@demoSectionButtons": {
+    "description": "Tiêu đề nhóm demo nút"
+  },
+  "demoButtonPrimary": "Primary button",
+  "@demoButtonPrimary": {
+    "description": "Nút demo chính"
+  },
+  "demoButtonOutline": "Outline button",
+  "@demoButtonOutline": {
+    "description": "Nút demo viền"
+  },
+  "demoSectionOverlays": "Dialogs and sheets",
+  "@demoSectionOverlays": {
+    "description": "Tiêu đề nhóm demo overlay"
+  },
+  "demoShowDialog": "Show dialog",
+  "@demoShowDialog": {
+    "description": "Nút mở hộp thoại demo"
+  },
+  "demoShowSheet": "Show bottom sheet",
+  "@demoShowSheet": {
+    "description": "Nút mở bottom sheet demo"
+  },
+  "demoShowToast": "Show toast",
+  "@demoShowToast": {
+    "description": "Nút hiện toast demo"
+  },
+  "demoDialogTitle": "Confirm",
+  "@demoDialogTitle": {
+    "description": "Tiêu đề hộp thoại demo"
+  },
+  "demoDialogBody": "Do you want to continue?",
+  "@demoDialogBody": {
+    "description": "Nội dung hộp thoại demo"
+  },
+  "demoDialogConfirm": "OK",
+  "@demoDialogConfirm": {
+    "description": "Nút đồng ý hộp thoại demo"
+  },
+  "demoDialogCancel": "Cancel",
+  "@demoDialogCancel": {
+    "description": "Nút hủy hộp thoại demo"
+  },
+  "demoSheetTitle": "Bottom sheet",
+  "@demoSheetTitle": {
+    "description": "Tiêu đề bottom sheet demo"
+  },
+  "demoSheetBody": "The bottom sheet content goes here.",
+  "@demoSheetBody": {
+    "description": "Nội dung bottom sheet demo"
+  },
+  "demoToastMessage": "This is a toast",
+  "@demoToastMessage": {
+    "description": "Nội dung toast demo"
+  },
+  "demoSectionStates": "States",
+  "@demoSectionStates": {
+    "description": "Tiêu đề nhóm demo trạng thái"
+  },
+  "demoSectionShimmer": "Shimmer",
+  "@demoSectionShimmer": {
+    "description": "Tiêu đề nhóm demo shimmer"
+  },
+  "profileTitle": "Profile",
+  "@profileTitle": {
+    "description": "Tiêu đề trang cá nhân"
+  },
+  "profileLanguage": "Language",
+  "@profileLanguage": {
+    "description": "Nhãn chọn ngôn ngữ"
+  },
+  "profileLanguageVietnamese": "Tiếng Việt",
+  "@profileLanguageVietnamese": {
+    "description": "Tên tiếng Việt"
+  },
+  "profileLanguageEnglish": "English",
+  "@profileLanguageEnglish": {
+    "description": "Tên tiếng Anh"
+  },
+  "profileVersion": "Version {version}",
+  "@profileVersion": {
+    "description": "Phiên bản ứng dụng",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "profileOpenWebview": "Open web page",
+  "@profileOpenWebview": {
+    "description": "Nút mở webview demo"
+  },
+  "forceUpdateTitle": "Update required",
+  "@forceUpdateTitle": {
+    "description": "Tiêu đề lớp phủ bắt buộc cập nhật"
+  },
+  "forceUpdateMessage": "This version is no longer supported. Please update the app to keep using it.",
+  "@forceUpdateMessage": {
+    "description": "Nội dung lớp phủ bắt buộc cập nhật"
+  },
+  "forceUpdateButton": "Update now",
+  "@forceUpdateButton": {
+    "description": "Nút mở cửa hàng ứng dụng để cập nhật"
+  },
+  "codePushCriticalTitle": "Critical update",
+  "@codePushCriticalTitle": {
+    "description": "Tiêu đề lớp phủ bản vá bắt buộc"
+  },
+  "codePushCriticalMessage": "An important update is ready. Please restart the app to continue.",
+  "@codePushCriticalMessage": {
+    "description": "Nội dung lớp phủ bản vá bắt buộc"
+  },
+  "codePushRecommendedTitle": "Update available",
+  "@codePushRecommendedTitle": {
+    "description": "Tiêu đề hộp thoại bản vá khuyến nghị"
+  },
+  "codePushRecommendedMessage": "A new update is ready. Restart the app to apply it now.",
+  "@codePushRecommendedMessage": {
+    "description": "Nội dung hộp thoại bản vá khuyến nghị"
+  },
+  "codePushRestartButton": "Restart now",
+  "@codePushRestartButton": {
+    "description": "Nút khởi động lại để áp dụng bản vá"
+  },
+  "codePushLaterButton": "Later",
+  "@codePushLaterButton": {
+    "description": "Nút bỏ qua hộp thoại bản vá trong phiên này"
+  },
+  "codePushManualRestartMessage": "Please close the app completely and reopen it to finish updating.",
+  "@codePushManualRestartMessage": {
+    "description": "Hiển thị thay cho nút khởi động lại khi ứng dụng không tự khởi động lại được"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Nút hủy"
+  },
+  "confirm": "Confirm",
+  "@confirm": {
+    "description": "Nút xác nhận"
+  },
+  "commonDataUpdated": "Data has been updated",
+  "@commonDataUpdated": {
+    "description": "Thông báo sau khi kéo để làm mới thành công"
+  },
+  "errorFailedToLogin": "Failed to login. Please try again.",
+  "@errorFailedToLogin": {
+    "description": "Lỗi đăng nhập thất bại"
+  },
+  "errorFailedToRefreshToken": "Failed to refresh the session. Please try again.",
+  "@errorFailedToRefreshToken": {
+    "description": "Lỗi làm mới token thất bại"
+  },
+  "loginTitle": "Sign in",
+  "@loginTitle": {
+    "description": "Tiêu đề trang đăng nhập"
+  },
+  "loginSubtitle": "Enter your phone number to continue",
+  "@loginSubtitle": {
+    "description": "Phụ đề trang đăng nhập"
+  },
+  "loginPhoneLabel": "Phone number",
+  "@loginPhoneLabel": {
+    "description": "Nhãn ô nhập số điện thoại"
+  },
+  "loginPhoneHint": "Enter phone number",
+  "@loginPhoneHint": {
+    "description": "Placeholder ô nhập số điện thoại"
+  },
+  "loginContinue": "Continue",
+  "@loginContinue": {
+    "description": "Nút tiếp tục đăng nhập"
+  },
+  "phoneInvalid": "Invalid phone number",
+  "@phoneInvalid": {
+    "description": "Lỗi số điện thoại chưa đúng"
+  },
+  "otpTitle": "Enter verification code",
+  "@otpTitle": {
+    "description": "Tiêu đề trang OTP"
+  },
+  "otpSubtitle": "A 6-digit code was sent to the phone number",
+  "@otpSubtitle": {
+    "description": "Phụ đề trang OTP"
+  },
+  "otpError": "Incorrect code. Please try again.",
+  "@otpError": {
+    "description": "Lỗi OTP sai"
+  },
+  "otpRateLimitExceeded": "Too many verification requests. Please try again later.",
+  "@otpRateLimitExceeded": {
+    "description": "Lỗi yêu cầu OTP quá nhiều lần"
+  },
+  "otpResend": "Resend",
+  "@otpResend": {
+    "description": "Nút gửi lại OTP"
+  },
+  "otpResendTimer": "Resend code in: ",
+  "@otpResendTimer": {
+    "description": "Nhãn đếm ngược gửi lại OTP"
+  },
+  "otpResending": "Resending the code...",
+  "@otpResending": {
+    "description": "Chữ khi đang gửi lại OTP"
+  },
+  "otpResendSuccess": "Code resent successfully!",
+  "@otpResendSuccess": {
+    "description": "Toast gửi lại OTP thành công"
+  },
+  "otpVerifyingTitle": "Verifying",
+  "@otpVerifyingTitle": {
+    "description": "Tiêu đề hộp thoại đang xác thực OTP"
+  },
+  "otpVerifyingBackConfirm": "The code is being verified. Are you sure you want to go back?",
+  "@otpVerifyingBackConfirm": {
+    "description": "Xác nhận khi quay lại lúc đang xác thực OTP"
+  },
+  "logoutDialogTitle": "Sign out?",
+  "@logoutDialogTitle": {
+    "description": "Tiêu đề hộp thoại đăng xuất"
+  },
+  "logoutDialogMessage": "Are you sure you want to sign out of this account?",
+  "@logoutDialogMessage": {
+    "description": "Nội dung hộp thoại đăng xuất"
+  },
+  "profileLogout": "Sign out",
+  "@profileLogout": {
+    "description": "Mục đăng xuất trong trang cá nhân"
+  },
+  "profileSettings": "Settings",
+  "@profileSettings": {
+    "description": "Mục cài đặt trong trang cá nhân"
+  },
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "Tiêu đề trang cài đặt"
+  },
+  "settingsNotifications": "Notifications",
+  "@settingsNotifications": {
+    "description": "Nhóm thông báo trong cài đặt"
+  },
+  "settingsNotificationsToggle": "Receive push notifications",
+  "@settingsNotificationsToggle": {
+    "description": "Công tắc thông báo đẩy"
+  },
+  "settingsNotificationsError": "Could not update the notification setting.",
+  "@settingsNotificationsError": {
+    "description": "Lỗi khi đổi cài đặt thông báo"
+  },
+  "settingsDeleteAccount": "Delete account",
+  "@settingsDeleteAccount": {
+    "description": "Mục xóa tài khoản"
+  },
+  "settingsDeleteAccountMessage": "Your account and data will be deleted. Tell us why you are leaving.",
+  "@settingsDeleteAccountMessage": {
+    "description": "Mô tả xóa tài khoản"
+  },
+  "settingsDeleteAccountHint": "Reason for deleting",
+  "@settingsDeleteAccountHint": {
+    "description": "Placeholder lý do xóa tài khoản"
+  },
+  "settingsDeleteAccountConfirm": "Delete account",
+  "@settingsDeleteAccountConfirm": {
+    "description": "Nút xác nhận xóa tài khoản"
+  },
+  "notificationsTitle": "Notifications",
+  "@notificationsTitle": {
+    "description": "Tiêu đề màn thông báo"
+  },
+  "notificationsMarkAllRead": "Mark all read",
+  "@notificationsMarkAllRead": {
+    "description": "Nút đánh dấu đã đọc tất cả"
+  },
+  "notificationsMarkAllReadSuccess": "Marked all as read.",
+  "@notificationsMarkAllReadSuccess": {
+    "description": "Toast đánh dấu đã đọc thành công"
+  },
+  "notificationsMarkAllReadFailed": "Couldn't mark all as read.",
+  "@notificationsMarkAllReadFailed": {
+    "description": "Toast đánh dấu đã đọc thất bại"
+  },
+  "notificationsEmptyTitle": "You have no notifications yet",
+  "@notificationsEmptyTitle": {
+    "description": "Tiêu đề trạng thái rỗng của thông báo"
+  },
+  "notificationsEmptyMessage": "New updates will show up here.",
+  "@notificationsEmptyMessage": {
+    "description": "Mô tả trạng thái rỗng của thông báo"
+  },
+  "notificationsRemindTitle": "Don't miss a thing",
+  "@notificationsRemindTitle": {
+    "description": "Tiêu đề thẻ nhắc bật thông báo"
+  },
+  "notificationsRemindMessage": "Turn on notifications to get the latest updates.",
+  "@notificationsRemindMessage": {
+    "description": "Nội dung thẻ nhắc bật thông báo"
+  },
+  "notificationsRemindEnable": "Turn on",
+  "@notificationsRemindEnable": {
+    "description": "Nút bật thông báo trên thẻ nhắc"
+  },
+  "timeJustNow": "Just now",
+  "@timeJustNow": {
+    "description": "Thời gian: vừa xong"
+  },
+  "timeMinutesAgo": "{count} min ago",
+  "@timeMinutesAgo": {
+    "description": "Thời gian: số phút trước",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "timeHoursAgo": "{count} h ago",
+  "@timeHoursAgo": {
+    "description": "Thời gian: số giờ trước",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "timeYesterday": "Yesterday",
+  "@timeYesterday": {
+    "description": "Thời gian: hôm qua"
+  },
+  "timeDaysAgo": "{count} d ago",
+  "@timeDaysAgo": {
+    "description": "Thời gian: số ngày trước",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

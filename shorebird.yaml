@@ -1,0 +1,9 @@
+# Replace app_id (and the flavor ids) with the ids from `shorebird init`.
+app_id: 00000000-0000-0000-0000-000000000000
+flavors:
+  dev: 00000000-0000-0000-0000-000000000000
+  uat: 00000000-0000-0000-0000-000000000000
+  prod: 00000000-0000-0000-0000-000000000000
+
+# Disabled: the patch flow is driven from Dart (lib/features/code_push).
+auto_update: false

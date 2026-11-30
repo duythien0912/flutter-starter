@@ -1,0 +1,12 @@
+# Sign out from the Profile tab and land back on the login form.
+#
+# PREREQUISITE — USE_MOCK_API=true (or TEST_PHONE/TEST_OTP of a real account);
+#   run via scripts/e2e.sh. Signs in first when no session exists.
+appId: ${APP_ID}
+name: Auth — logout from profile
+properties:
+  order: 20
+---
+- runFlow: ../shared/ensure_logged_in.yaml
+- runFlow: ../shared/logout.yaml
+- takeScreenshot: auth-logout-01-login

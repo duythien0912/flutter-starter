@@ -1,0 +1,30 @@
+# Settings switch the app between English and Vietnamese, and back.
+#
+# PREREQUISITE — USE_MOCK_API=true (or TEST_PHONE/TEST_OTP of a real account);
+#   run via scripts/e2e.sh. The flow ends in Vietnamese, the default.
+appId: ${APP_ID}
+name: Profile — switch language
+properties:
+  order: 40
+---
+- runFlow: ../shared/ensure_logged_in.yaml
+- tapOn:
+    id: nav-profile
+- tapOn:
+    id: profile-settings
+- extendedWaitUntil:
+    visible:
+      id: settings-language-en
+    timeout: 15000
+- tapOn:
+    id: settings-language-en
+- extendedWaitUntil:
+    visible: "(?s).*(Receive push notifications).*"
+    timeout: 10000
+- takeScreenshot: language-01-english
+- tapOn:
+    id: settings-language-vi
+- extendedWaitUntil:
+    visible: "(?s).*(Nhận thông báo đẩy).*"
+    timeout: 10000
+- takeScreenshot: language-02-vietnamese

@@ -1,0 +1,67 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Dev",
+      "request": "launch",
+      "type": "dart",
+      "preLaunchTask": "Copy Config (dev)",
+      "program": "lib/main.dart",
+      "toolArgs": [
+        "--flavor",
+        "dev",
+        "--dart-define-from-file=.env.dev"
+      ]
+    },
+    {
+      "name": "UAT",
+      "request": "launch",
+      "type": "dart",
+      "preLaunchTask": "Copy Config (uat)",
+      "program": "lib/main.dart",
+      "toolArgs": [
+        "--flavor",
+        "uat",
+        "--dart-define-from-file=.env.uat"
+      ]
+    },
+    {
+      "name": "Production",
+      "request": "launch",
+      "type": "dart",
+      "preLaunchTask": "Copy Config (prod)",
+      "program": "lib/main.dart",
+      "toolArgs": [
+        "--flavor",
+        "prod",
+        "--dart-define-from-file=.env.prod"
+      ]
+    },
+    {
+      "name": "Profile UAT",
+      "request": "launch",
+      "type": "dart",
+      "preLaunchTask": "Copy Config (uat)",
+      "program": "lib/main.dart",
+      "flutterMode": "profile",
+      "toolArgs": [
+        "--flavor",
+        "uat",
+        "--dart-define-from-file=.env.uat"
+      ]
+    },
+    {
+      "name": "Profile Production",
+      "request": "launch",
+      "type": "dart",
+      "preLaunchTask": "Copy Config (prod)",
+      "program": "lib/main.dart",
+      "flutterMode": "profile",
+      "toolArgs": [
+        "--flavor",
+        "prod",
+        "--dart-define-from-file=.env.prod"
+      ]
+    }
+  ]
+}
