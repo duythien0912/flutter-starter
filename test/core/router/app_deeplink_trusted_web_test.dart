@@ -116,6 +116,47 @@ void main() {
     });
   });
 
+  group('Given a push that links to the webview on an untrusted host,', () {
+    testWidgets('when it is tapped, then the webview is not pushed.',
+        (tester) async {
+      final (router, handler) = await _pump(tester);
+
+      await handler.handleNotificationDeepLink(
+        'appstarter://webview?url=${Uri.encodeComponent('https://evil.org/x')}',
+        extra: <String, dynamic>{'notification_id': '7'},
+      );
+      await tester.pumpAndSettle();
+
+      expect(router.canPop(), isFalse);
+    });
+  });
+
+  group('Given a push whose external link sits inside navigation,', () {
+    testWidgets('when it is tapped, then that link opens in the browser.',
+        (tester) async {
+      final launched = <Object?>[];
+      TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+          .setMockMethodCallHandler(
+        const MethodChannel('plugins.flutter.io/url_launcher'),
+        (call) async {
+          if (call.method == 'launch') launched.add(call.arguments['url']);
+          return true;
+        },
+      );
+      final (_, handler) = await _pump(tester);
+
+      await handler.handleNotificationDeepLink(
+        'https://promo.example.com/x',
+        extra: <String, dynamic>{
+          'navigation': '{"external_link":"https://promo.example.com/x"}',
+        },
+      );
+      await tester.pumpAndSettle();
+
+      expect(launched, ['https://promo.example.com/x']);
+    });
+  });
+
   group('Given an app link to the webview on a trusted host,', () {
     testWidgets('when it is handled, then the webview is pushed.',
         (tester) async {

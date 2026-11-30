@@ -317,13 +317,16 @@ class FirebaseMessagingService {
         nav['deeplink']?.toString();
     if (deepLink != null && deepLink.isNotEmpty) return deepLink;
 
+    return externalLinkFromData(data);
+  }
+
+  /// The push's external link, top level or inside `navigation`.
+  static String? externalLinkFromData(Map<String, dynamic> data) {
+    final Map<String, dynamic> nav = _parseNavigation(data['navigation']);
     final String? externalLink = data['external_link']?.toString() ??
         data['externallink']?.toString() ??
         nav['external_link']?.toString() ??
         nav['externallink']?.toString();
-
-    if (externalLink != null && externalLink.isNotEmpty) return externalLink;
-
-    return null;
+    return externalLink == null || externalLink.isEmpty ? null : externalLink;
   }
 }

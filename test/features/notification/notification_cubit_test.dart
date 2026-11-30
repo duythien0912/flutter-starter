@@ -39,6 +39,21 @@ class _HeldDatasource extends MockNotificationDatasource {
   }
 }
 
+/// Holds the mark-all-read reply until [fail] runs, then reports failure.
+class _HeldMarkAllDatasource extends MockNotificationDatasource {
+  _HeldMarkAllDatasource() : super(count: 25);
+
+  final _gate = Completer<void>();
+
+  void fail() => _gate.complete();
+
+  @override
+  Future<bool> markAllAsRead() async {
+    await _gate.future;
+    return false;
+  }
+}
+
 NotificationCubit _build({MockNotificationDatasource? datasource}) {
   final repository = NotificationRepositoryImpl(
     datasource: datasource ?? MockNotificationDatasource(count: 25),
@@ -147,6 +162,51 @@ void main() {
     test('then the previous user\'s inbox and badge are not shown.', () {
       expect(heldCubit.state, isA<NotificationInitial>());
       expect(heldCubit.state.unreadCount, 0);
+    });
+  });
+
+  group(
+      'Given mark-all-read is in flight, when the user logs out and the call '
+      'then fails,', () {
+    late NotificationCubit heldCubit;
+
+    setUp(() async {
+      final datasource = _HeldMarkAllDatasource();
+      heldCubit = _build(datasource: datasource);
+      await heldCubit.loadNotifications();
+      final markAll = heldCubit.markAllAsRead();
+      heldCubit.clearForLogout();
+      datasource.fail();
+      await markAll;
+    });
+    tearDown(() => heldCubit.close());
+
+    test('then the previous user\'s inbox is not shown again.', () {
+      expect(heldCubit.state, isA<NotificationInitial>());
+    });
+  });
+
+  group(
+      'Given mark-all-read is in flight, when the badge count refreshes and '
+      'the call then fails,', () {
+    late NotificationCubit heldCubit;
+
+    setUp(() async {
+      final datasource = _HeldMarkAllDatasource();
+      heldCubit = _build(datasource: datasource);
+      await heldCubit.refreshUnreadCount();
+      await heldCubit.loadNotifications();
+      final markAll = heldCubit.markAllAsRead();
+      await heldCubit.refreshUnreadCount();
+      datasource.fail();
+      await markAll;
+      await pumpEventQueue();
+    });
+    tearDown(() => heldCubit.close());
+
+    test('then the unread messages show as unread again.', () {
+      final state = heldCubit.state as NotificationLoaded;
+      expect(state.notifications.where((m) => !m.isRead), hasLength(3));
     });
   });
 

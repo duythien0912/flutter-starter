@@ -25,12 +25,19 @@ class CheckForceUpdateUseCase {
 
   final bool Function() isAndroid;
 
+  final Future<String> Function() currentVersion;
+
   static bool _defaultIsAndroid() => Platform.isAndroid;
+
+  static Future<String> _defaultCurrentVersion() async =>
+      (await PackageInfo.fromPlatform()).version;
 
   CheckForceUpdateUseCase(
     this.repository, {
     bool Function()? isAndroid,
-  }) : isAndroid = isAndroid ?? _defaultIsAndroid;
+    Future<String> Function()? currentVersion,
+  })  : isAndroid = isAndroid ?? _defaultIsAndroid,
+        currentVersion = currentVersion ?? _defaultCurrentVersion;
 
   Future<Either<Failure, AppUpdateCheckResult>> call() async {
     final result = await repository.getUpdateConfig();
@@ -38,15 +45,20 @@ class CheckForceUpdateUseCase {
     return await result.fold(
       (_) => Future.value(const Right(AppUpdateNotRequired())),
       (config) async {
-        final info = await PackageInfo.fromPlatform();
-        final currentVersion = info.version;
+        final String installedVersion;
+        try {
+          installedVersion = await currentVersion();
+        } catch (_) {
+          // Same as an unreadable config: never block the app on it.
+          return const Right(AppUpdateNotRequired());
+        }
 
         final minimumVersion = isAndroid()
             ? config.minimumVersionAndroid
             : config.minimumVersionIos;
 
         if (!VersionUtils.isCurrentVersionLower(
-          currentVersion,
+          installedVersion,
           minimumVersion,
         )) {
           return const Right(AppUpdateNotRequired());

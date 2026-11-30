@@ -1,3 +1,6 @@
+import 'dart:async';
+
+import 'package:flutter/foundation.dart';
 import 'package:app_starter/shared/cubits/safe_cubit.dart';
 import 'package:app_starter/features/analytics/domain/constants/analytics_events.dart';
 import 'package:app_starter/features/analytics/domain/track.dart';
@@ -79,38 +82,44 @@ class PhoneAuthCubit extends SafeCubit<PhoneAuthState> {
     // Verification was cancelled while the request was in-flight
     if (_verifyToken != currentToken) return;
 
-    result.fold(
-      (failure) => safeEmit(PhoneAuthOtpError(failure.message)),
-      (otpLoginResult) async {
-        final loginResult = otpLoginResult.loginResult!;
-
-        // Set user context in Sentry (GDPR-compliant)
-        await SentryConfig.setUser(
-          userId: loginResult.user.externalId ?? 'unknown',
-        );
-
-        final sentryId = await SentryIdentifierService.instance
-            .getCachedIdentifier(loginResult.user.externalId ?? 'unknown');
-
-        // Dismissal can cancel verification during the Sentry awaits too.
-        if (_verifyToken != currentToken) return;
-
-        SentryConfig.addBreadcrumb(
-          'User logged in via phone OTP',
-          category: 'auth',
-          data: {'sentry_id': sentryId ?? 'unknown', 'method': 'phone_otp'},
-        );
-
-        // Sent only once the session is actually accepted.
-        trackEvent(AnalyticsEvents.login, {'method': 'phone-otp'});
-
-        onAuthenticated(
-          AuthAuthenticated(
-            loginResult.user,
-            isFirstLogin: loginResult.isFirstLogin,
-          ),
-        );
+    final OtpLoginResult? success = result.fold(
+      (failure) {
+        safeEmit(PhoneAuthOtpError(failure.message));
+        return null;
       },
+      (otpLoginResult) => otpLoginResult,
     );
+    if (success == null) return;
+    final loginResult = success.loginResult!;
+
+    // Sent only once the session is actually accepted.
+    trackEvent(AnalyticsEvents.login, {'method': 'phone-otp'});
+
+    // Before any await: the tokens are saved, so a cancel must not leave the
+    // UI signed out while the session stays on disk.
+    onAuthenticated(
+      AuthAuthenticated(
+        loginResult.user,
+        isFirstLogin: loginResult.isFirstLogin,
+      ),
+    );
+
+    unawaited(_recordLoginInSentry(loginResult.user.externalId ?? 'unknown'));
+  }
+
+  Future<void> _recordLoginInSentry(String externalId) async {
+    // No setUser here: AuthCubit sets the Sentry user, and a late call could
+    // re-tag a session that has already logged out.
+    try {
+      final sentryId = await SentryIdentifierService.instance
+          .getCachedIdentifier(externalId);
+      SentryConfig.addBreadcrumb(
+        'User logged in via phone OTP',
+        category: 'auth',
+        data: {'sentry_id': sentryId ?? 'unknown', 'method': 'phone_otp'},
+      );
+    } catch (e) {
+      debugPrint('[PhoneAuthCubit] Failed to record login in Sentry: $e');
+    }
   }
 }

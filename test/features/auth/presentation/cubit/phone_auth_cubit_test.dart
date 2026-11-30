@@ -123,6 +123,21 @@ void main() {
     });
   });
 
+  group(
+      'Given a valid code, when the page is dismissed right after the '
+      'verification returns,', () {
+    setUp(() async {
+      repo.verifyResults.add(const Right(VerifyOtpResult(tokens: _tokens)));
+      await cubit.verifyOtp(phone: _phone, otp: '123456');
+      cubit.cancelVerification();
+      await pumpEventQueue();
+    });
+
+    test('then the user whose session was saved is signed in.', () {
+      expect(authenticated.single.user, _user);
+    });
+  });
+
   group('Given a verification is cancelled while in flight,', () {
     setUp(() async {
       repo.verifyResults.add(const Right(VerifyOtpResult(tokens: _tokens)));

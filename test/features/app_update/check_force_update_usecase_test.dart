@@ -69,6 +69,21 @@ void main() {
     });
   });
 
+  group('Given the installed version cannot be read, when the check runs,', () {
+    test('then no update is required', () async {
+      final result = await CheckForceUpdateUseCase(
+        _FakeRepository(const Right(_config)),
+        isAndroid: () => true,
+        currentVersion: () async => throw Exception('channel down'),
+      )();
+
+      expect(
+        result.getOrElse(() => throw StateError('expected Right')),
+        isA<AppUpdateNotRequired>(),
+      );
+    });
+  });
+
   group('Given the config cannot be read, when the check runs,', () {
     test('then no update is required', () async {
       final result = await _check(

@@ -74,6 +74,8 @@ class AuthCubit extends SafeCubit<AuthState> {
     } catch (e, s) {
       logger.e('[AuthCubit] Failed to invalidate device token.',
           error: e, stackTrace: s);
+      // The server still sends this user's pushes to the device: rotate the token.
+      unawaited(_resetDevicePush());
     }
 
     final result = await logoutUseCase();

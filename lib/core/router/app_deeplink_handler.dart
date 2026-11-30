@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:app_starter/core/router/app_routes.dart';
 import 'package:app_starter/core/router/screen_tracker.dart';
+import 'package:app_starter/core/services/firebase_messaging_service.dart';
 import 'package:app_starter/core/services/sentry_config.dart';
 
 class AppDeeplinkHandler {
@@ -140,8 +141,12 @@ class AppDeeplinkHandler {
   }
 
   Future<void> _launchExternalLink(Object? extra) async {
-    if (extra is! Map || extra['external_link'] == null) return;
-    final url = Uri.tryParse(extra['external_link'].toString());
+    if (extra is! Map) return;
+    final String? link = FirebaseMessagingService.externalLinkFromData(
+      extra.map((key, value) => MapEntry(key.toString(), value)),
+    );
+    if (link == null) return;
+    final url = Uri.tryParse(link);
     if (url != null && url.hasScheme && await canLaunchUrl(url)) {
       await launchUrl(url, mode: LaunchMode.externalApplication);
     }
@@ -298,8 +303,13 @@ class AppDeeplinkHandler {
     String? deeplinkUrl,
   }) {
     final Uri? target = Uri.tryParse(location);
-    if (target?.path == AppRoutes.webview && extra == null) {
-      final Uri? page = Uri.tryParse(target!.queryParameters['url'] ?? '');
+    // A link from outside (app link, push) carries a deeplinkUrl; its extra is
+    // the push payload, which the webview route reads `url` from too.
+    if (target?.path == AppRoutes.webview &&
+        (extra == null || deeplinkUrl != null)) {
+      final Object? extraUrl = extra is Map ? extra['url'] : null;
+      final Uri? page = Uri.tryParse(
+          extraUrl?.toString() ?? target!.queryParameters['url'] ?? '');
       if (page == null || !isTrustedWebUrl(page, _trustedWebHosts)) {
         // An outside link must not show any page inside the app's chrome.
         _log('⚠️ Untrusted webview url, opening in browser: $page');

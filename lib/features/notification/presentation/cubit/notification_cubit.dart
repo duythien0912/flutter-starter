@@ -328,13 +328,30 @@ class NotificationCubit extends SafeCubit<NotificationState> {
       unreadCount: 0,
       isProcessing: true,
     ));
+    final int session = _session;
 
     // Fire API call in background, revert on failure
     final bool result = await _markAllNotificationsAsReadUseCase();
 
     if (!result) {
-      // Revert to pre-optimistic state immediately so UI matches error toast
-      safeEmit(current.copyWith(isProcessing: false));
+      // Undo the read marks on what is shown now, not the pre-call snapshot:
+      // the user may have logged out or the list may have changed meanwhile.
+      final NotificationLoaded? latest = _currentLoadedState();
+      if (session == _session && latest != null) {
+        final Map<int, MessageStatus> before = {
+          for (final NotificationMessage n in current.notifications)
+            n.id: n.status,
+        };
+        safeEmit(latest.copyWith(
+          notifications: latest.notifications
+              .map((NotificationMessage n) => before.containsKey(n.id)
+                  ? n.copyWith(status: before[n.id])
+                  : n)
+              .toList(),
+          unreadCount: current.unreadCount,
+          isProcessing: false,
+        ));
+      }
       unawaited(refreshUnreadCount());
       return false;
     }
